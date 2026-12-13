@@ -1,0 +1,13 @@
+"strategy","capacity_pct","follow_up_slots","early_captured","precision_pct","recall_pct","no_visit_early_captured","no_visit_recall_pct"
+"Random selection",5,605,59,9.8,5.1,23,4.9
+"Random selection",10,1210,125,10.3,10.9,49,10.4
+"Random selection",15,1815,184,10.1,16,73,15.4
+"Random selection",20,2420,253,10.5,22,101,21.4
+"Previous inpatient visits",5,605,151,25,13.2,0,0
+"Previous inpatient visits",10,1210,252,20.8,22,0,0
+"Previous inpatient visits",15,1815,345,19,30.1,0,0
+"Previous inpatient visits",20,2420,421,17.4,36.7,0,0
+"Logistic regression",5,605,153,25.3,13.3,0,0
+"Logistic regression",10,1210,253,20.9,22,1,0.2
+"Logistic regression",15,1815,348,19.2,30.3,3,0.6
+"Logistic regression",20,2420,432,17.9,37.6,10,2.1
